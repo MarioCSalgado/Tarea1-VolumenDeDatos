@@ -5,7 +5,7 @@
 ## Integrantes
 
 - Franco Ponce Chacana
-- Mario Salgado Orellana
+- Mario Salgado
 
 ## Datos
 
