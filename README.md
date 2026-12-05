@@ -2,10 +2,20 @@
 
 **Universidad de Concepción — 2026-2**
 
+Implementamos **Count-Min Sketch (CMS)** y **CountSketch (CS)** en C++ sobre una ventana deslizante de 60 s que avanza cada 10 s, y los usamos para detectar un **DDoS** y un **scan** inyectados en una traza real de tráfico de la red MAWI. Comparamos los sketches con el conteo exacto en error, memoria y latencia de detección.
+
+## Resultados
+
+- Con w = 4096 (80 KB por sketch), los dos sketches detectan ambos ataques en la misma ventana que el conteo exacto, sin falsos positivos ni negativos.
+- Con la misma memoria, CountSketch es más preciso: sin ataques, su error relativo medio fue de 3,7 % con w = 4096, frente a 14,5 % de CMS.
+- Con w = 256 (5 KB), CMS sobreestima y da la alarma una ventana antes de tiempo, con 2 falsos positivos en promedio.
+
+La tabla completa está en [`actividad 2/actividad2/resultados/tabla_resumen.md`](actividad%202/actividad2/resultados/tabla_resumen.md).
+
 ## Integrantes
 
 - Franco Ponce Chacana
-- Mario Salgado
+- Mario Salgado Orellana
 
 ## Datos
 
